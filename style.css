@@ -1,0 +1,142 @@
+
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Design */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #333;
+    line-height: 1.7;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Main Sections */
+body > div {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Profile Header */
+body > div:first-child {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-radius: 12px;
+}
+
+body > div:first-child h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+body > div:first-child h3 {
+    font-size: 15px;
+    font-weight: normal;
+    margin: 5px 0;
+}
+
+/* Section Headings */
+h2 {
+    color: #17365d;
+    font-size: 22px;
+    margin-bottom: 15px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #3498db;
+}
+
+h3 {
+    color: #245580;
+    margin-bottom: 10px;
+}
+
+/* Paragraph */
+p {
+    font-size: 15px;
+    margin-bottom: 10px;
+    text-align: justify;
+}
+
+/* Lists */
+ul {
+    padding-left: 25px;
+}
+
+li {
+    padding: 4px 0;
+    font-size: 15px;
+}
+
+li::marker {
+    color: #3498db;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background-color: white;
+}
+
+th {
+    background-color: #17365d;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+}
+
+tr:nth-child(even) {
+    background-color: #eef4fa;
+}
+
+tr:hover {
+    background-color: #e1efff;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 10px;
+        margin: 10px auto;
+    }
+
+    body > div {
+        padding: 15px;
+    }
+
+    body > div:first-child h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 7px;
+        font-size: 12px;
+    }
+}
